@@ -1,0 +1,7 @@
+
+// created ths because pyright wasnt reading venv
+{
+  "venvPath": ".",
+  "venv": ".venv"
+}
+
